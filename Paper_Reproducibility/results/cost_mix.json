@@ -1,0 +1,23 @@
+{
+ "frames": 100,
+ "frame_size": [
+  720,
+  1280
+ ],
+ "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+ "detect_plus": {
+  "ms_per_frame": 19.8,
+  "networks": 1,
+  "parameters_m": 9.5
+ },
+ "pose_plus": {
+  "ms_per_frame": 19.0,
+  "networks": 1,
+  "parameters_m": 11.5
+ },
+ "nbjw": {
+  "ms_per_frame": 143.9,
+  "networks": 3,
+  "parameters_m": 131.9
+ }
+}

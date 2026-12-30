@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these data, results or evidence, please cite the paper."
+title: "Pitch landmarks as object classes for football homography estimation: datasets, results and evidence"
+type: dataset
+repository: "https://github.com/Mahmoud-Ramzi5/Paper2_Homography"
+authors:
+  - given-names: Mahmoud
+    family-names: Ramzi
+    affiliation: "Department of Artificial Intelligence, Faculty of Information Technology Engineering, Damascus University"
+  - given-names: Madhat
+    family-names: Alsoos
+    affiliation: "Department of Artificial Intelligence, Faculty of Information Technology Engineering, Damascus University"
+preferred-citation:
+  type: article
+  title: "Pitch landmarks as object classes for football homography estimation"
+  authors:
+    - given-names: Mahmoud
+      family-names: Ramzi
+    - given-names: Madhat
+      family-names: Alsoos
+  year: 2026

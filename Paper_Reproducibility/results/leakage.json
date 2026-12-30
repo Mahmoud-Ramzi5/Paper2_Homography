@@ -1,0 +1,51 @@
+{
+ "rf pitch test vs rf train": {
+  "frames": 28,
+  "train": 255,
+  "median": 0.869,
+  "p95": 0.987,
+  "repeats": 5
+ },
+ "dfl_test vs rf pitch train": {
+  "frames": 138,
+  "train": 255,
+  "median": 0.74,
+  "p95": 0.995,
+  "repeats": 19
+ },
+ "dfl_heldout vs rf pitch train": {
+  "frames": 240,
+  "train": 255,
+  "median": 0.734,
+  "p95": 0.804,
+  "repeats": 0
+ },
+ "tswc test vs tswc train": {
+  "frames": 887,
+  "train": 2857,
+  "median": 0.662,
+  "p95": 0.783,
+  "repeats": 2
+ },
+ "wc14 test vs wc14 train": {
+  "frames": 186,
+  "train": 209,
+  "median": 0.662,
+  "p95": 0.819,
+  "repeats": 0
+ },
+ "rf ball test vs rf ball train": {
+  "frames": 125,
+  "train": 989,
+  "median": 0.972,
+  "p95": 0.999,
+  "repeats": 92
+ },
+ "dfl ball benchmark vs rf ball train": {
+  "frames": 112,
+  "train": 989,
+  "median": 0.716,
+  "p95": 0.996,
+  "repeats": 14
+ }
+}
